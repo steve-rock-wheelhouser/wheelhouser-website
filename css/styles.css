@@ -1,10 +1,10 @@
 /* ==========================================================================
    WHEELHOUSER LLC — "OBSIDIAN TITANIUM & SAPPHIRE GLASS" DESIGN SYSTEM
-   Version: 2.0.0 (2026-11-15)
+   Version: 2.0.5 (2026-12-04)
    Cross-Platform Native Software Studio & Custom Desktop App Engineering
    ========================================================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap');
+/* Fonts loaded via non-blocking <link> in HTML <head> */
 
 :root {
     /* Core Obsidian Titanium Surfaces */
@@ -89,6 +89,39 @@ img {
 a {
     text-decoration: none;
     color: inherit;
+}
+
+.skip-link {
+    position: absolute;
+    left: -9999px;
+    top: auto;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+    position: fixed;
+    left: 1rem;
+    top: 1rem;
+    width: auto;
+    height: auto;
+    overflow: visible;
+    z-index: 10000;
+    padding: 0.65rem 1.15rem;
+    border-radius: 10px;
+    background: var(--primary-color);
+    color: #050811;
+    font-weight: 700;
+    font-size: 0.9rem;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+}
+
+:where(a:any-link, button, summary):focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
 }
 
 .container {

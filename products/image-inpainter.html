@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wheelhouser Image Inpainter | Offline On-Device AI Object &amp; Blemish Eraser</title>
-    <meta name="description" content="Seamlessly erase unwanted objects, people, watermarks, and blemishes from photos 100% offline using on-device LaMa AI neural network inpainting for Linux, Windows, and macOS.">
+    <title>Wheelhouser Image Inpainter | Offline AI Object Eraser</title>
+    <meta name="description" content="Erase unwanted objects, watermarks, and blemishes 100% offline using on-device LaMa neural inpainting on Linux, Windows, and macOS—zero cloud uploads.">
     <link rel="canonical" href="https://wheelhouser.com/products/image-inpainter.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wheelhouser LLC">
@@ -13,9 +14,11 @@
     <meta property="og:url" content="https://wheelhouser.com/products/image-inpainter.html">
     <meta property="og:image" content="https://wheelhouser.com/images/image-inpainter/screenshots/1.png">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://wheelhouser.com/images/image-inpainter/screenshots/1.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=2.0.4">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/styles.css?v=2.0.5">
     <link rel="icon" href="../images/wheelhouser-W/web/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="/manifest.json">
     <script type="application/ld+json">
@@ -44,11 +47,12 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="site-header">
         <div class="container">
             <a href="/" class="logo">
-                <img src="../images/wheelhouser-W/wheelhouser-07.png" alt="Wheelhouser LLC Emblem">
+                <img src="../images/wheelhouser-W/wheelhouser-07.webp" alt="Wheelhouser LLC Emblem" width="128" height="128">
                 <span class="logo-wordmark">
                     <span class="logo-title">Wheelhouser</span>
                     <span class="logo-subtitle">Native Software Studio</span>
@@ -56,7 +60,7 @@
             </a>
 
             <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
 
             <nav>
@@ -71,21 +75,21 @@
         </div>
     </header>
 
-    <main class="product-page">
+    <main class="product-page" id="main-content" tabindex="-1">
         
         <section class="product-header">
             <div class="container">
                 <div class="product-header-content">
-                    <img src="../images/image-inpainter/icon.svg" alt="Wheelhouser Image Inpainter App Icon" class="product-big-icon">
+                    <img src="../images/image-inpainter/icon.webp" alt="Wheelhouser Image Inpainter App Icon" class="product-big-icon" width="160" height="160" fetchpriority="high">
                     <div class="product-title-block">
                         <h1>Wheelhouser Image Inpainter</h1>
                         <p class="product-tagline">Seamlessly erase unwanted objects from photos.</p>
                         <div class="product-meta-row">
                             <span class="meta-pill">v0.1.0</span>
                             <span class="meta-pill">GPL-3.0</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/linux.svg" alt="Linux" class="distro-pill-icon"> Linux</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.svg" alt="Windows" class="distro-pill-icon"> Windows</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.svg" alt="macOS" class="distro-pill-icon"> macOS</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/linux.webp" alt="Linux" class="distro-pill-icon" width="64" height="64"> Linux</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.webp" alt="Windows" class="distro-pill-icon" width="64" height="64"> Windows</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.webp" alt="macOS" class="distro-pill-icon" width="64" height="64"> macOS</span>
                         </div>
                     </div>
                 </div>
@@ -96,13 +100,13 @@
             <div class="carousel-container">
                 <div class="carousel-track">
                     <div class="carousel-item">
-                        <img src="../images/image-inpainter/screenshots/1.png" alt="Wheelhouser Image Inpainter brush mask selecting object to remove" loading="lazy">
+                        <img src="../images/image-inpainter/screenshots/1.webp" alt="Wheelhouser Image Inpainter brush mask selecting object to remove" loading="lazy" width="1400" height="751" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/image-inpainter/screenshots/2.png" alt="Wheelhouser Image Inpainter on-device LaMa AI neural inpainting result" loading="lazy">
+                        <img src="../images/image-inpainter/screenshots/2.webp" alt="Wheelhouser Image Inpainter on-device LaMa AI neural inpainting result" loading="lazy" width="900" height="714" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/image-inpainter/screenshots/3.png" alt="Wheelhouser Image Inpainter before and after comparison view" loading="lazy">
+                        <img src="../images/image-inpainter/screenshots/3.webp" alt="Wheelhouser Image Inpainter before and after comparison view" loading="lazy" width="1048" height="833" decoding="async">
                     </div>
                 </div>
                 <p class="carousel-hint">Scroll for more images &rarr;</p>
@@ -134,9 +138,9 @@
                     <h3>Downloads</h3>
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/linux.svg" alt="Linux" class="distro-header-icon">
-                            <img src="../images/icons/apple.svg" alt="macOS" class="distro-header-icon">
-                            <img src="../images/icons/windows.svg" alt="Windows" class="distro-header-icon">
+                            <img src="../images/icons/linux.webp" alt="Linux" class="distro-header-icon" width="64" height="64">
+                            <img src="../images/icons/apple.webp" alt="macOS" class="distro-header-icon" width="64" height="64">
+                            <img src="../images/icons/windows.webp" alt="Windows" class="distro-header-icon" width="64" height="64">
                             <h4>Linux, macOS &amp; Windows</h4>
                         </div>
                         <p style="color: var(--accent-color); font-size: 0.9rem;">Native installers are currently being packaged for <strong>marquee-magic.com</strong> and <strong>repo.wheelhouser.com</strong>.</p>
@@ -168,7 +172,7 @@
             <div class="footer-enterprise-grid">
                 <div class="footer-brand-col">
                     <div class="footer-crest-row">
-                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest">
+                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest" width="256" height="256" loading="lazy" decoding="async">
                         <div>
                             <div class="footer-brand-title">Wheelhouser LLC</div>
                             <div class="footer-brand-sub">Sovereign Native Software</div>
@@ -236,6 +240,6 @@
                 .catch(err => console.log('Service Worker registration failed'));
         }
     </script>
-    <script src="../js/main.js?v=2.0.1"></script>
+    <script defer src="../js/main.js?v=2.0.1"></script>
 </body>
 </html>

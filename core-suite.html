@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wheelhouser Core Workstation Suite | Native Browser, File Manager, Code Editor &amp; Terminal</title>
-    <meta name="description" content="Explore Wheelhouser LLC's four essential cross-platform desktop applications: Web Browser, File Browser, Text Editor, and Terminal—engineered natively with Python &amp; Qt6 across Windows 11, macOS, and Enterprise Linux with zero tracking, zero data sales, and zero ads.">
+    <title>Core Workstation Suite | Browser, Files, Editor, Terminal</title>
+    <meta name="description" content="Wheelhouser's four native Python &amp; Qt6 desktop apps—Web Browser, File Browser, Text Editor, and Terminal—for Windows, macOS, and Linux with zero tracking.">
     <link rel="canonical" href="https://wheelhouser.com/core-suite.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wheelhouser LLC">
@@ -13,9 +14,11 @@
     <meta property="og:url" content="https://wheelhouser.com/core-suite.html">
     <meta property="og:image" content="https://wheelhouser.com/images/web-browser/screenshots/preview.webp">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://wheelhouser.com/images/web-browser/screenshots/preview.webp">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="css/styles.css?v=2.0.4">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="css/styles.css?v=2.0.5">
     <link rel="icon" href="images/wheelhouser-W/web/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="/manifest.json">
     <script type="application/ld+json">
@@ -38,11 +41,12 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="site-header">
         <div class="container">
             <a href="/" class="logo">
-                <img src="images/wheelhouser-W/wheelhouser-07.png" alt="Wheelhouser LLC Emblem">
+                <img src="images/wheelhouser-W/wheelhouser-07.webp" alt="Wheelhouser LLC Emblem" width="128" height="128">
                 <span class="logo-wordmark">
                     <span class="logo-title">Wheelhouser</span>
                     <span class="logo-subtitle">Native Software Studio</span>
@@ -50,7 +54,7 @@
             </a>
 
             <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
 
             <nav>
@@ -65,7 +69,7 @@
         </div>
     </header>
 
-    <main>
+    <main id="main-content" tabindex="-1">
 
         <!-- CORE SUITE HERO & PRIVACY COVENANT -->
         <section class="wh-hero">
@@ -192,7 +196,7 @@
                                     <span class="window-version" id="ver-web-browser">v0.24.2</span>
                                 </div>
                                 <a href="products/web-browser.html" class="studio-screenshot-wrap" aria-label="Explore Wheelhouser Web Browser">
-                                    <img src="images/web-browser/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser Web Browser Dark Mode Multi-Tab Desktop Interface" loading="lazy">
+                                    <img src="images/web-browser/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser Web Browser Dark Mode Multi-Tab Desktop Interface" fetchpriority="high">
                                 </a>
                             </div>
                             <div class="forefront-body">
@@ -214,9 +218,9 @@
                                 </ul>
                                 <div class="forefront-footer">
                                     <span class="app-platform-pill cross-platform">
-                                        <img src="images/icons/linux.svg" alt="Linux" class="card-os-icon">
-                                        <img src="images/icons/windows.svg" alt="Windows" class="card-os-icon">
-                                        <img src="images/icons/apple.svg" alt="macOS" class="card-os-icon">
+                                        <img src="images/icons/linux.webp" alt="Linux" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/windows.webp" alt="Windows" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/apple.webp" alt="macOS" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
                                         Linux &bull; Windows &bull; macOS
                                     </span>
                                     <a href="products/web-browser.html" class="forefront-cta">Explore &amp; Install &rarr;</a>
@@ -233,7 +237,7 @@
                                     <span class="window-version" id="ver-file-browser">v0.10.0</span>
                                 </div>
                                 <a href="products/file-browser.html" class="studio-screenshot-wrap" aria-label="Explore Wheelhouser File Browser">
-                                    <img src="images/file-browser/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser File Browser Dual-Pane File Manager with Embedded Terminal" loading="lazy">
+                                    <img src="images/file-browser/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser File Browser Dual-Pane File Manager with Embedded Terminal" loading="lazy" decoding="async">
                                 </a>
                             </div>
                             <div class="forefront-body">
@@ -255,9 +259,9 @@
                                 </ul>
                                 <div class="forefront-footer">
                                     <span class="app-platform-pill cross-platform">
-                                        <img src="images/icons/linux.svg" alt="Linux" class="card-os-icon">
-                                        <img src="images/icons/windows.svg" alt="Windows" class="card-os-icon">
-                                        <img src="images/icons/apple.svg" alt="macOS" class="card-os-icon">
+                                        <img src="images/icons/linux.webp" alt="Linux" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/windows.webp" alt="Windows" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/apple.webp" alt="macOS" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
                                         Linux &bull; Windows &bull; macOS
                                     </span>
                                     <a href="products/file-browser.html" class="forefront-cta">Explore &amp; Install &rarr;</a>
@@ -274,7 +278,7 @@
                                     <span class="window-version" id="ver-text-editor">v0.14.2</span>
                                 </div>
                                 <a href="products/text-editor.html" class="studio-screenshot-wrap" aria-label="Explore Wheelhouser Text Editor">
-                                    <img src="images/text-editor/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser Text Editor Syntax Highlighting and Multi-Tab Python Code View" loading="lazy">
+                                    <img src="images/text-editor/screenshots/preview.webp" width="1100" height="688" alt="Wheelhouser Text Editor Syntax Highlighting and Multi-Tab Python Code View" loading="lazy" decoding="async">
                                 </a>
                             </div>
                             <div class="forefront-body">
@@ -296,9 +300,9 @@
                                 </ul>
                                 <div class="forefront-footer">
                                     <span class="app-platform-pill cross-platform">
-                                        <img src="images/icons/linux.svg" alt="Linux" class="card-os-icon">
-                                        <img src="images/icons/windows.svg" alt="Windows" class="card-os-icon">
-                                        <img src="images/icons/apple.svg" alt="macOS" class="card-os-icon">
+                                        <img src="images/icons/linux.webp" alt="Linux" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/windows.webp" alt="Windows" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/apple.webp" alt="macOS" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
                                         Linux &bull; Windows &bull; macOS
                                     </span>
                                     <a href="products/text-editor.html" class="forefront-cta">Explore &amp; Install &rarr;</a>
@@ -315,7 +319,7 @@
                                     <span class="window-version" id="ver-terminal">v0.32.0</span>
                                 </div>
                                 <a href="products/terminal.html" class="studio-screenshot-wrap" aria-label="Explore Wheelhouser Terminal">
-                                    <img src="images/terminal/screenshots/preview.webp" width="1100" height="581" alt="Wheelhouser Terminal Multi-Tab TrueColor Command Shell Interface" loading="lazy">
+                                    <img src="images/terminal/screenshots/preview.webp" width="1100" height="581" alt="Wheelhouser Terminal Multi-Tab TrueColor Command Shell Interface" loading="lazy" decoding="async">
                                 </a>
                             </div>
                             <div class="forefront-body">
@@ -337,9 +341,9 @@
                                 </ul>
                                 <div class="forefront-footer">
                                     <span class="app-platform-pill cross-platform">
-                                        <img src="images/icons/linux.svg" alt="Linux" class="card-os-icon">
-                                        <img src="images/icons/windows.svg" alt="Windows" class="card-os-icon">
-                                        <img src="images/icons/apple.svg" alt="macOS" class="card-os-icon">
+                                        <img src="images/icons/linux.webp" alt="Linux" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/windows.webp" alt="Windows" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
+                                        <img src="images/icons/apple.webp" alt="macOS" class="card-os-icon" width="64" height="64" loading="lazy" decoding="async">
                                         Linux &bull; Windows &bull; macOS
                                     </span>
                                     <a href="products/terminal.html" class="forefront-cta">Explore &amp; Install &rarr;</a>
@@ -363,7 +367,7 @@
                 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 1.5rem;">
                     <div>
                         <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <img src="images/icons/rocky.svg" alt="RPM" style="width: 18px; height: 18px;">
+                            <img src="images/icons/rocky.svg" alt="RPM" style="width: 18px; height: 18px;" width="192" height="192">
                             Rocky 10, AlmaLinux 10 &amp; Fedora 44/45 (DNF)
                         </h3>
                         <div class="code-snippet-box">
@@ -377,7 +381,7 @@
 
                     <div>
                         <h3 style="font-size: 1rem; color: #fff; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem;">
-                            <img src="images/icons/debian.svg" alt="DEB" style="width: 18px; height: 18px;">
+                            <img src="images/icons/debian.webp" alt="DEB" style="width: 18px; height: 18px;" width="64" height="64">
                             Debian 13 (Trixie) &amp; Ubuntu 26.04 LTS (APT)
                         </h3>
                         <div class="code-snippet-box">
@@ -413,7 +417,7 @@
             <div class="footer-enterprise-grid">
                 <div class="footer-brand-col">
                     <div class="footer-crest-row">
-                        <img src="images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest">
+                        <img src="images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest" width="256" height="256" loading="lazy" decoding="async">
                         <div>
                             <div class="footer-brand-title">Wheelhouser LLC</div>
                             <div class="footer-brand-sub">Sovereign Native Software</div>
@@ -474,7 +478,7 @@
         </div>
     </footer>
 
-    <script src="js/main.js?v=2.0.1"></script>
+    <script defer src="js/main.js?v=2.0.1"></script>
 </body>
 </html>
 

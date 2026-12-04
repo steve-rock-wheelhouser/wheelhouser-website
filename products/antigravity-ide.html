@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google Antigravity IDE Linux Packaging (RPM &amp; DEB) | Wheelhouser LLC</title>
-    <meta name="description" content="Official Linux enterprise packaging (RPM &amp; DEB), build automation, desktop environment integration, and launcher utility for Google Antigravity IDE across Rocky Linux 10, AlmaLinux 10, Fedora 44, Debian 13, and Ubuntu 26.04 LTS.">
+    <title>Antigravity IDE Linux RPM &amp; DEB Packages | Wheelhouser</title>
+    <meta name="description" content="Signed RPM and DEB Linux packaging, desktop integration, and launcher utility for Google Antigravity IDE on Rocky 10, Alma 10, Fedora, Debian, and Ubuntu.">
     <link rel="canonical" href="https://wheelhouser.com/products/antigravity-ide.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wheelhouser LLC">
@@ -13,9 +14,11 @@
     <meta property="og:url" content="https://wheelhouser.com/products/antigravity-ide.html">
     <meta property="og:image" content="https://wheelhouser.com/images/antigravity-ide/icon.png">
     <meta name="twitter:card" content="summary">
+    <meta name="twitter:image" content="https://wheelhouser.com/images/antigravity-ide/icon.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=2.0.4">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/styles.css?v=2.0.5">
     <link rel="icon" href="../images/wheelhouser-W/web/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="/manifest.json">
     <script type="application/ld+json">
@@ -44,11 +47,12 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="site-header">
         <div class="container">
             <a href="/" class="logo">
-                <img src="../images/wheelhouser-W/wheelhouser-07.png" alt="Wheelhouser LLC Emblem">
+                <img src="../images/wheelhouser-W/wheelhouser-07.webp" alt="Wheelhouser LLC Emblem" width="128" height="128">
                 <span class="logo-wordmark">
                     <span class="logo-title">Wheelhouser</span>
                     <span class="logo-subtitle">Native Software Studio</span>
@@ -56,7 +60,7 @@
             </a>
 
             <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
 
             <nav>
@@ -71,25 +75,25 @@
         </div>
     </header>
 
-    <main class="product-page">
+    <main class="product-page" id="main-content" tabindex="-1">
 
         <section class="product-header">
             <div class="container">
                 <div class="product-header-content">
-                    <img src="../images/antigravity-ide/icon.png" alt="Google Antigravity IDE Icon" class="product-big-icon">
+                    <img src="../images/antigravity-ide/icon.webp" alt="Google Antigravity IDE Icon" class="product-big-icon" width="160" height="160" fetchpriority="high">
                     <div class="product-title-block">
                         <h1>Google Antigravity IDE</h1>
                         <p class="product-tagline">Official Linux RPM &amp; DEB packaging, desktop integration, and launcher utility for Google Antigravity IDE.</p>
                         <div class="product-meta-row">
                             <span class="meta-pill">v1.0.0-1</span>
                             <span class="meta-pill">GPL-3.0</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon"> Rocky 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon"> Alma 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon"> Fedora 44</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.svg" alt="Debian" class="distro-pill-icon"> Debian 13</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-pill-icon"> Ubuntu 26.04 LTS</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.svg" alt="Windows" class="distro-pill-icon"> Windows</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.svg" alt="macOS" class="distro-pill-icon"> macOS</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon" width="192" height="192"> Rocky 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon" width="61" height="60"> Alma 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon" width="267" height="267"> Fedora 44</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.webp" alt="Debian" class="distro-pill-icon" width="64" height="64"> Debian 13</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-pill-icon" width="64" height="64"> Ubuntu 26.04 LTS</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.webp" alt="Windows" class="distro-pill-icon" width="64" height="64"> Windows</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.webp" alt="macOS" class="distro-pill-icon" width="64" height="64"> macOS</span>
                         </div>
                     </div>
                 </div>
@@ -125,21 +129,21 @@
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/windows.svg" alt="Windows" class="distro-header-icon">
-                            <img src="../images/icons/apple.svg" alt="macOS" class="distro-header-icon">
+                            <img src="../images/icons/windows.webp" alt="Windows" class="distro-header-icon" width="64" height="64">
+                            <img src="../images/icons/apple.webp" alt="macOS" class="distro-header-icon" width="64" height="64">
                             <h4>Windows &amp; macOS</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Native installers provided directly by Google:</p>
                         <a href="https://antigravity.google/download" class="btn-download" target="_blank" rel="noopener" style="margin-bottom: 0.5rem;">
-                            <img src="../images/icons/windows.svg" alt="Windows icon" class="os-icon" style="height: 1.5rem;">
-                            <img src="../images/icons/apple.svg" alt="macOS icon" class="os-icon" style="height: 1.5rem;">
+                            <img src="../images/icons/windows.webp" alt="Windows icon" class="os-icon" style="height: 1.5rem;" width="64" height="64">
+                            <img src="../images/icons/apple.webp" alt="macOS icon" class="os-icon" style="height: 1.5rem;" width="64" height="64">
                             <span>Official Google Installers (Win / Mac)</span>
                         </a>
                     </div>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon">
+                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon" width="192" height="192">
                             <h4>Rocky Linux 10 / Enterprise Linux</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -155,7 +159,7 @@ sudo dnf install -y antigravity-ide</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon">
+                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon" width="61" height="60">
                             <h4>AlmaLinux 10</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -171,7 +175,7 @@ sudo dnf install -y antigravity-ide</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon">
+                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon" width="267" height="267">
                             <h4>Fedora Linux 44</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -187,7 +191,7 @@ sudo dnf install -y antigravity-ide</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/debian.svg" alt="Debian" class="distro-header-icon">
+                            <img src="../images/icons/debian.webp" alt="Debian" class="distro-header-icon" width="64" height="64">
                             <h4>Debian 13 (Trixie)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -206,7 +210,7 @@ sudo apt update &amp;&amp; sudo apt install -y antigravity-ide</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-header-icon">
+                            <img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-header-icon" width="64" height="64">
                             <h4>Ubuntu 26.04 LTS (Resolute)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -252,7 +256,7 @@ sudo apt update &amp;&amp; sudo apt install -y antigravity-ide</code></pre>
             <div class="footer-enterprise-grid">
                 <div class="footer-brand-col">
                     <div class="footer-crest-row">
-                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest">
+                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest" width="256" height="256" loading="lazy" decoding="async">
                         <div>
                             <div class="footer-brand-title">Wheelhouser LLC</div>
                             <div class="footer-brand-sub">Sovereign Native Software</div>
@@ -313,6 +317,6 @@ sudo apt update &amp;&amp; sudo apt install -y antigravity-ide</code></pre>
         </div>
     </footer>
 
-    <script src="../js/main.js?v=2.0.1"></script>
+    <script defer src="../js/main.js?v=2.0.1"></script>
 </body>
 </html>

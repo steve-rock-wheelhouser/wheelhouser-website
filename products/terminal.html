@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wheelhouser Terminal | Cross-Platform Desktop Terminal Emulator, SSH &amp; POSIX Shell</title>
-    <meta name="description" content="Hardware-accelerated cross-platform desktop terminal emulator with multi-tab workspaces, built-in Unix/POSIX utilities on Windows (SSH, SCP, Rsync, grep, awk, curl), 24-bit TrueColor, and private local WAI assistance for Linux, Windows 11, and macOS.">
+    <title>Wheelhouser Terminal | Cross-Platform SSH &amp; POSIX Shell</title>
+    <meta name="description" content="Hardware-accelerated desktop terminal with multi-tab workspaces, TrueColor, built-in POSIX/SSH tools on Windows, and local AI for Linux, Windows, and macOS.">
     <link rel="canonical" href="https://wheelhouser.com/products/terminal.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wheelhouser LLC">
@@ -13,9 +14,11 @@
     <meta property="og:url" content="https://wheelhouser.com/products/terminal.html">
     <meta property="og:image" content="https://wheelhouser.com/images/terminal/screenshots/2.png">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://wheelhouser.com/images/terminal/screenshots/2.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=2.0.4">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/styles.css?v=2.0.5">
     <link rel="icon" href="../images/wheelhouser-W/web/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="/manifest.json">
     <script type="application/ld+json">
@@ -43,11 +46,12 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="site-header">
         <div class="container">
             <a href="/" class="logo">
-                <img src="../images/wheelhouser-W/wheelhouser-07.png" alt="Wheelhouser LLC Emblem">
+                <img src="../images/wheelhouser-W/wheelhouser-07.webp" alt="Wheelhouser LLC Emblem" width="128" height="128">
                 <span class="logo-wordmark">
                     <span class="logo-title">Wheelhouser</span>
                     <span class="logo-subtitle">Native Software Studio</span>
@@ -55,7 +59,7 @@
             </a>
 
             <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
 
             <nav>
@@ -70,25 +74,25 @@
         </div>
     </header>
 
-    <main class="product-page">
+    <main class="product-page" id="main-content" tabindex="-1">
 
         <section class="product-header">
             <div class="container">
                 <div class="product-header-content">
-                    <img src="../images/terminal/icon.png" alt="Wheelhouser Terminal Desktop Icon" class="product-big-icon">
+                    <img src="../images/terminal/icon.webp" alt="Wheelhouser Terminal Desktop Icon" class="product-big-icon" width="160" height="160" fetchpriority="high">
                     <div class="product-title-block">
                         <h1>Wheelhouser Terminal</h1>
                         <p class="product-tagline">Hardware-accelerated cross-platform terminal emulator with built-in SSH, native POSIX utilities on Windows, and local AI command assistance.</p>
                         <div class="product-meta-row">
                             <span class="meta-pill" id="terminal-version-pill">v0.32.0</span>
                             <span class="meta-pill">Core Workstation Suite</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.svg" alt="Windows" class="distro-pill-icon"> Windows 10/11</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.svg" alt="macOS" class="distro-pill-icon"> macOS</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon"> Rocky 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon"> Alma 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon"> Fedora 44/45</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.svg" alt="Debian" class="distro-pill-icon"> Debian 13</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-pill-icon"> Ubuntu 26.04</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/windows.webp" alt="Windows" class="distro-pill-icon" width="64" height="64"> Windows 10/11</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/apple.webp" alt="macOS" class="distro-pill-icon" width="64" height="64"> macOS</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon" width="192" height="192"> Rocky 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon" width="61" height="60"> Alma 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon" width="267" height="267"> Fedora 44/45</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.webp" alt="Debian" class="distro-pill-icon" width="64" height="64"> Debian 13</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-pill-icon" width="64" height="64"> Ubuntu 26.04</span>
                         </div>
                     </div>
                 </div>
@@ -99,16 +103,16 @@
             <div class="carousel-container">
                 <div class="carousel-track">
                     <div class="carousel-item">
-                        <img src="../images/terminal/screenshots/2.png" alt="Wheelhouser Terminal multi-tab directory listing with ANSI TrueColor syntax coloring" loading="lazy">
+                        <img src="../images/terminal/screenshots/2.png" alt="Wheelhouser Terminal multi-tab directory listing with ANSI TrueColor syntax coloring" loading="lazy" width="1366" height="721" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/terminal/screenshots/1.png" alt="Wheelhouser Terminal built-in cross-platform POSIX and Unix command registry" loading="lazy">
+                        <img src="../images/terminal/screenshots/1.webp" alt="Wheelhouser Terminal built-in cross-platform POSIX and Unix command registry" loading="lazy" width="1400" height="875" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/terminal/screenshots/3.png" alt="Wheelhouser Terminal developer command suite including awk, curl, find, git, grep, and htop" loading="lazy">
+                        <img src="../images/terminal/screenshots/3.webp" alt="Wheelhouser Terminal developer command suite including awk, curl, find, git, grep, and htop" loading="lazy" width="1366" height="813" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/terminal/screenshots/4.png" alt="Wheelhouser Terminal remote fleet tools including ssh, scp, rsync, sed, tar, and wget" loading="lazy">
+                        <img src="../images/terminal/screenshots/4.webp" alt="Wheelhouser Terminal remote fleet tools including ssh, scp, rsync, sed, tar, and wget" loading="lazy" width="1366" height="813" decoding="async">
                     </div>
                 </div>
                 <p class="carousel-hint">Scroll horizontally for more views &rarr;</p>
@@ -142,39 +146,39 @@
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/windows.svg" alt="Windows" class="distro-header-icon">
+                            <img src="../images/icons/windows.webp" alt="Windows" class="distro-header-icon" width="64" height="64">
                             <h4>Windows 10 &amp; 11</h4>
                         </div>
                         <a href="ms-windows-store://pdp/?productid=9N2HWXSPTS19" class="btn-download" id="download-windows">
-                            <img src="../images/icons/windows.svg" alt="Windows icon" class="os-icon">
+                            <img src="../images/icons/windows.webp" alt="Windows icon" class="os-icon" width="64" height="64">
                             <span id="download-windows-text">Microsoft Store (v0.32.0)</span>
                         </a>
                     </div>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/apple.svg" alt="macOS" class="distro-header-icon">
+                            <img src="../images/icons/apple.webp" alt="macOS" class="distro-header-icon" width="64" height="64">
                             <h4>macOS</h4>
                         </div>
                         <a href="https://marquee-magic.com/assets/downloads/Terminal_0.32.0_macOS_arm64.dmg" class="btn-download" id="download-mac-arm" style="margin-bottom: 0.5rem;">
-                            <img src="../images/icons/apple.svg" alt="Apple icon" class="os-icon">
+                            <img src="../images/icons/apple.webp" alt="Apple icon" class="os-icon" width="64" height="64">
                             <span id="download-mac-arm-text">Apple Silicon DMG (ARM64 &bull; v0.32.0)</span>
                         </a>
                         <a href="https://marquee-magic.com/assets/downloads/Terminal_0.32.0_macOS_x86_64.dmg" class="btn-download" id="download-mac-x86">
-                            <img src="../images/icons/apple.svg" alt="Apple icon" class="os-icon">
+                            <img src="../images/icons/apple.webp" alt="Apple icon" class="os-icon" width="64" height="64">
                             <span id="download-mac-x86-text">Intel DMG (x86_64 &bull; v0.32.0)</span>
                         </a>
                     </div>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon">
-                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon">
-                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon">
+                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon" width="192" height="192">
+                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon" width="61" height="60">
+                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon" width="267" height="267">
                             <h4>Linux (RPM / DNF)</h4>
                         </div>
                         <a href="https://repo.wheelhouser.com" class="btn-download" id="download-linux" style="margin-bottom: 0.5rem;">
-                            <img src="../images/icons/linux.svg" alt="Linux icon" class="os-icon">
+                            <img src="../images/icons/linux.webp" alt="Linux icon" class="os-icon" width="64" height="64">
                             <span id="download-linux-text">Wheelhouser Package Repo (v0.32.0)</span>
                         </a>
                         <div class="code-snippet-box">
@@ -188,7 +192,7 @@
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/debian.svg" alt="Debian" class="distro-header-icon">
+                            <img src="../images/icons/debian.webp" alt="Debian" class="distro-header-icon" width="64" height="64">
                             <h4>Debian 13 (Trixie)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -207,7 +211,7 @@ sudo apt update &amp;&amp; sudo apt install -y terminal</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-header-icon">
+                            <img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-header-icon" width="64" height="64">
                             <h4>Ubuntu 26.04 LTS (Resolute)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -252,7 +256,7 @@ sudo apt update &amp;&amp; sudo apt install -y terminal</code></pre>
             <div class="footer-enterprise-grid">
                 <div class="footer-brand-col">
                     <div class="footer-crest-row">
-                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest">
+                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest" width="256" height="256" loading="lazy" decoding="async">
                         <div>
                             <div class="footer-brand-title">Wheelhouser LLC</div>
                             <div class="footer-brand-sub">Sovereign Native Software</div>
@@ -378,7 +382,7 @@ sudo apt update &amp;&amp; sudo apt install -y terminal</code></pre>
         }
         document.addEventListener('DOMContentLoaded', fetchAndUpdateVersion);
     </script>
-    <script src="../js/main.js?v=2.0.1"></script>
+    <script defer src="../js/main.js?v=2.0.1"></script>
 </body>
 </html>
 

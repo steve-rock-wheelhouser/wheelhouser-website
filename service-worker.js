@@ -1,5 +1,5 @@
-// Ultra-minimal Service Worker for Wheelhouser LLC (v11 — Canonical Root & Cleanup)
-const CACHE_NAME = 'wheelhouser-minimal-v11';
+// Ultra-minimal Service Worker for Wheelhouser LLC (v12 — Performance, WebP, A11y & Metadata Optimization)
+const CACHE_NAME = 'wheelhouser-minimal-v12';
 
 const PRE_CACHE_RESOURCES = [
   '/',
@@ -7,7 +7,7 @@ const PRE_CACHE_RESOURCES = [
   '/services.html',
   '/about.html',
   '/offline.html',
-  '/css/styles.css?v=2.0.4',
+  '/css/styles.css?v=2.0.5',
   '/js/main.js?v=2.0.1',
   '/manifest.json'
 ];

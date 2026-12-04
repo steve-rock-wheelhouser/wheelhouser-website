@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wheelhouser Auto-Updates | Automated Linux Package &amp; Security Patch Manager</title>
-    <meta name="description" content="Automated system package updates and reboot policy manager for Linux (Rocky Linux 10, AlmaLinux 10, Fedora 44, Debian 13, Ubuntu 26.04 LTS). Zero-day CVE security patching, compiler-aware reboot protection, and unified CLI.">
+    <title>Wheelhouser Auto-Updates | Linux Security Patch Manager</title>
+    <meta name="description" content="Automated Linux package updates and reboot policy manager for Rocky 10, Alma 10, Fedora, Debian 13, and Ubuntu 26.04 with safe CVE security patching.">
     <link rel="canonical" href="https://wheelhouser.com/products/auto-updates.html">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Wheelhouser LLC">
@@ -13,9 +14,11 @@
     <meta property="og:url" content="https://wheelhouser.com/products/auto-updates.html">
     <meta property="og:image" content="https://wheelhouser.com/images/auto-updates/auto-updates-banner.png">
     <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://wheelhouser.com/images/auto-updates/auto-updates-banner.png">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="../css/styles.css?v=2.0.4">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+    <link rel="stylesheet" href="../css/styles.css?v=2.0.5">
     <link rel="icon" href="../images/wheelhouser-W/web/favicon.ico" type="image/x-icon">
     <link rel="manifest" href="/manifest.json">
     <script type="application/ld+json">
@@ -44,11 +47,12 @@
     </script>
 </head>
 <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <header class="site-header">
         <div class="container">
             <a href="/" class="logo">
-                <img src="../images/wheelhouser-W/wheelhouser-07.png" alt="Wheelhouser LLC Emblem">
+                <img src="../images/wheelhouser-W/wheelhouser-07.webp" alt="Wheelhouser LLC Emblem" width="128" height="128">
                 <span class="logo-wordmark">
                     <span class="logo-title">Wheelhouser</span>
                     <span class="logo-subtitle">Native Software Studio</span>
@@ -56,7 +60,7 @@
             </a>
 
             <button id="mobile-menu-toggle" class="mobile-menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
             </button>
 
             <nav>
@@ -71,23 +75,23 @@
         </div>
     </header>
 
-    <main class="product-page">
+    <main class="product-page" id="main-content" tabindex="-1">
 
         <section class="product-header">
             <div class="container">
                 <div class="product-header-content">
-                    <img src="../images/auto-updates/icon.svg" alt="Wheelhouser Auto-Updates Linux Package Manager Icon" class="product-big-icon">
+                    <img src="../images/auto-updates/icon.svg" alt="Wheelhouser Auto-Updates Linux Package Manager Icon" class="product-big-icon" width="1024" height="1024" fetchpriority="high">
                     <div class="product-title-block">
                         <h1>Wheelhouser Auto-Updates</h1>
                         <p class="product-tagline">Turnkey automated package maintenance, zero-day CVE patching, compiler-aware reboot protection, and unified multi-distribution management for Linux.</p>
                         <div class="product-meta-row">
                             <span class="meta-pill">v1.4.3-1</span>
                             <span class="meta-pill">GPL-3.0-or-later</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon"> Rocky 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon"> Alma 10</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon"> Fedora 44</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.svg" alt="Debian" class="distro-pill-icon"> Debian 13</span>
-                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-pill-icon"> Ubuntu 26.04 LTS</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-pill-icon" width="192" height="192"> Rocky 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-pill-icon" width="61" height="60"> Alma 10</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/fedora.svg" alt="Fedora" class="distro-pill-icon" width="267" height="267"> Fedora 44</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/debian.webp" alt="Debian" class="distro-pill-icon" width="64" height="64"> Debian 13</span>
+                            <span class="meta-pill distro-pill"><img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-pill-icon" width="64" height="64"> Ubuntu 26.04 LTS</span>
                         </div>
                     </div>
                 </div>
@@ -99,16 +103,16 @@
             <div class="carousel-container">
                 <div class="carousel-track">
                     <div class="carousel-item">
-                        <img src="../images/auto-updates/auto-updates-banner.png" alt="Auto-Updates Showcase Hero Banner" loading="lazy">
+                        <img src="../images/auto-updates/auto-updates-banner.webp" alt="Auto-Updates Showcase Hero Banner" loading="lazy" width="1400" height="788" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/auto-updates/screenshots/1.png" alt="Real-time system status and scheduled update timer inspection" loading="lazy">
+                        <img src="../images/auto-updates/screenshots/1.webp" alt="Real-time system status and scheduled update timer inspection" loading="lazy" width="1205" height="621" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/auto-updates/screenshots/2.png" alt="Interactive command-line interface and configuration options" loading="lazy">
+                        <img src="../images/auto-updates/screenshots/2.webp" alt="Interactive command-line interface and configuration options" loading="lazy" width="1400" height="827" decoding="async">
                     </div>
                     <div class="carousel-item">
-                        <img src="../images/auto-updates/screenshots/3.png" alt="Comprehensive Unix system administration manual page" loading="lazy">
+                        <img src="../images/auto-updates/screenshots/3.webp" alt="Comprehensive Unix system administration manual page" loading="lazy" width="1400" height="827" decoding="async">
                     </div>
                 </div>
                 <p class="carousel-hint">Scroll for more images &rarr;</p>
@@ -244,7 +248,7 @@ man auto-updates</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon">
+                            <img src="../images/icons/rocky.svg" alt="Rocky Linux" class="distro-header-icon" width="192" height="192">
                             <h4>Rocky Linux 10 / Enterprise Linux 10</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -261,7 +265,7 @@ auto-updates status</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon">
+                            <img src="../images/icons/almalinux.svg" alt="AlmaLinux" class="distro-header-icon" width="61" height="60">
                             <h4>AlmaLinux 10</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -278,7 +282,7 @@ auto-updates status</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon">
+                            <img src="../images/icons/fedora.svg" alt="Fedora" class="distro-header-icon" width="267" height="267">
                             <h4>Fedora Linux 44</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install repository release package and application:</p>
@@ -295,7 +299,7 @@ auto-updates status</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/debian.svg" alt="Debian" class="distro-header-icon">
+                            <img src="../images/icons/debian.webp" alt="Debian" class="distro-header-icon" width="64" height="64">
                             <h4>Debian 13 (Trixie)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -315,7 +319,7 @@ auto-updates status</code></pre>
 
                     <div class="download-group">
                         <div class="download-group-header">
-                            <img src="../images/icons/ubuntu.svg" alt="Ubuntu" class="distro-header-icon">
+                            <img src="../images/icons/ubuntu.webp" alt="Ubuntu" class="distro-header-icon" width="64" height="64">
                             <h4>Ubuntu 26.04 LTS (Resolute)</h4>
                         </div>
                         <p style="font-size: 0.85rem; color: var(--accent-color); margin-bottom: 0.5rem;">Install GPG keyring, repository source, and package:</p>
@@ -362,7 +366,7 @@ auto-updates status</code></pre>
             <div class="footer-enterprise-grid">
                 <div class="footer-brand-col">
                     <div class="footer-crest-row">
-                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest">
+                        <img src="../images/wheelhouser-icon/resized_icons/wheelhouser-icon_256x256.webp" alt="Wheelhouser LLC Waterwheel Crest" width="256" height="256" loading="lazy" decoding="async">
                         <div>
                             <div class="footer-brand-title">Wheelhouser LLC</div>
                             <div class="footer-brand-sub">Sovereign Native Software</div>
@@ -423,6 +427,6 @@ auto-updates status</code></pre>
         </div>
     </footer>
 
-    <script src="../js/main.js?v=2.0.1"></script>
+    <script defer src="../js/main.js?v=2.0.1"></script>
 </body>
 </html>
