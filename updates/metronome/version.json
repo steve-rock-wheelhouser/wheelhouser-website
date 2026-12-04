@@ -1,18 +1,18 @@
 {
   "windows": {
     "latest_version": "0.3.0",
-    "url": "https://wheelhouser.com/products/index.html",
+    "url": "https://wheelhouser.com/products/",
     "release_notes": "Legacy utility manifest."
   },
   "macos": {
     "latest_version": "0.3.0",
-    "url": "https://wheelhouser.com/products/index.html",
+    "url": "https://wheelhouser.com/products/",
     "release_notes": "Legacy utility manifest."
   },
   "linux": {
     "latest_version": "0.3.0",
-    "url": "https://wheelhouser.com/products/index.html",
+    "url": "https://wheelhouser.com/products/",
     "release_notes": "Legacy utility manifest."
   },
-  "fallback_url": "https://wheelhouser.com/products/index.html"
+  "fallback_url": "https://wheelhouser.com/products/"
 }

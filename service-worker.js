@@ -1,9 +1,8 @@
-// Ultra-minimal Service Worker for Wheelhouser LLC (v10 — Dedicated Core Suite Page & Streamlined Homepage)
-const CACHE_NAME = 'wheelhouser-minimal-v10';
+// Ultra-minimal Service Worker for Wheelhouser LLC (v11 — Canonical Root & Cleanup)
+const CACHE_NAME = 'wheelhouser-minimal-v11';
 
 const PRE_CACHE_RESOURCES = [
   '/',
-  '/index.html',
   '/core-suite.html',
   '/services.html',
   '/about.html',

@@ -6,13 +6,13 @@
   },
   "macos": {
     "latest_version": "1.0.0",
-    "url": "https://wheelhouser.com/products/index.html",
+    "url": "https://wheelhouser.com/products/",
     "release_notes": "Template application manifest."
   },
   "linux": {
     "latest_version": "1.0.0",
-    "url": "https://wheelhouser.com/products/index.html",
+    "url": "https://wheelhouser.com/products/",
     "release_notes": "Template application manifest."
   },
-  "fallback_url": "https://wheelhouser.com/products/index.html"
+  "fallback_url": "https://wheelhouser.com/products/"
 }
