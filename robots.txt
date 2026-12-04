@@ -3,6 +3,7 @@ Allow: /
 Disallow: /diagnostics.html
 Disallow: /icons.html
 Disallow: /offline.html
+Disallow: /AGENTS.md
 
 # Explicitly allow AI Search & Answer Engine crawlers
 User-agent: OAI-SearchBot
