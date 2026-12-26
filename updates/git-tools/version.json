@@ -1,23 +1,23 @@
 {
   "windows": {
-    "latest_version": "1.10.1",
-    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.10.1-x64.msix",
-    "sideload_url": "https://marquee-magic.com/assets/downloads/git-tools-1.10.1-Sideload.msix",
-    "release_notes": "Version 1.10.1 Release: Strict Authenticode verification and cross-platform native shims."
+    "latest_version": "1.11.1",
+    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.11.1-x64.msix",
+    "sideload_url": "https://marquee-magic.com/assets/downloads/git-tools-1.11.1-Sideload.msix",
+    "release_notes": "Version 1.11.1 Release: Strict Authenticode verification and cross-platform native shims."
   },
   "macos_arm64": {
-    "latest_version": "1.10.1",
-    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.10.1_macOS_arm64.dmg",
-    "release_notes": "Version 1.10.1 Release (Apple Silicon)."
+    "latest_version": "1.11.1",
+    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.11.1_macOS_arm64.dmg",
+    "release_notes": "Version 1.11.1 Release (Apple Silicon)."
   },
   "macos_x86_64": {
-    "latest_version": "1.10.1",
-    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.10.1_macOS_x86_64.dmg",
-    "release_notes": "Version 1.10.1 Release (Intel)."
+    "latest_version": "1.11.1",
+    "url": "https://marquee-magic.com/assets/downloads/git-tools-1.11.1_macOS_x86_64.dmg",
+    "release_notes": "Version 1.11.1 Release (Intel)."
   },
   "linux": {
     "distro": "rocky/almalinux/fedora/debian/ubuntu",
-    "latest_version": "1.10.1",
+    "latest_version": "1.11.1",
     "url": "https://repo.wheelhouser.com",
     "release_notes": "Install or upgrade with: sudo dnf install git-tools"
   },
