@@ -132,7 +132,7 @@ sudo apt update
 ### 7. Wheelhouser Git Tools (`git-tools`)
 - **URL:** https://wheelhouser.com/products/git-tools.html
 - **Package Name:** `git-tools`
-- **Version:** 1.10.1
+- **Version:** 1.11.1
 - **Stack:** Python 3.12/3.13, PySide6, Rich, Bash, PowerShell
 - **Platforms:** Rocky Linux 10, AlmaLinux 10, Fedora 44/45, Debian 13, Ubuntu 26.04 LTS, Windows 10/11 (MSIX), macOS 12+ (ARM64 & Intel DMG)
 - **Capabilities:** Smart `push`/`pull` autostash workflows, `undo` soft rollback, `git-tools dashboard` interactive repository fleet TUI, and `git-tools scan-secrets` credential leak guard.
